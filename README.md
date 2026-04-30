@@ -27,3 +27,26 @@ See full mapping in `docs/wiring.md`.
 - The keypad is wired as a matrix: firmware energizes rows and reads columns.
 - On key press detection, firmware executes the key action and updates LED outputs.
 - A 300ms delay provides basic debouncing and prevents repeated triggers.
+
+## Diferencia entre español e ingles
+| Idioma   | Resultado            |
+|----------|----------------------|
+| Español  | Bueno                |
+| Inglés   | Más técnico          |
+| Inglés   | Mejor estructura     |
+| Inglés   | Mejor documentación  |
+
+Conclusión:
+
+CODEX responde mejor en inglés.
+
+## Conclusion
+El uso de herramientas de inteligencia artificial como CODEX representa una gran ventaja en el área tecnológica y educativa. En esta actividad se utilizó CODEX para documentar una práctica electrónica basada en Raspberry Pi Pico W, teclado matricial y LEDs programados con MicroPython.
+
+Primero se analizó un proyecto realizado en Wokwi. Posteriormente se detectó que el código original estaba en lenguaje Arduino C++, por lo que fue necesario convertirlo a MicroPython para cumplir con los requisitos de la práctica. CODEX ayudó a reorganizar la estructura del repositorio, generar documentación técnica y explicar el funcionamiento del hardware.
+
+Una ventaja importante es que CODEX agiliza la creación de archivos README, diagramas lógicos y documentación profesional. Sin embargo, una limitante observada es que CODEX no interpreta imágenes directamente, por lo tanto fue necesario utilizar ChatGPT para describir el circuito electrónico mostrado en pantalla.
+
+También se comparó el uso en español e inglés. Se observó que al usar prompts en inglés los resultados fueron más detallados y técnicos, debido a que muchos modelos fueron entrenados mayormente en ese idioma.
+
+En conclusión, CODEX es una excelente herramienta de apoyo para estudiantes de electrónica y programación, ya que permite ahorrar tiempo en documentación, organización de proyectos y mejora de código fuente.
